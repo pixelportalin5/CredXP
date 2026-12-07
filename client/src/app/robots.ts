@@ -17,6 +17,31 @@ const PRIVATE_PATHS = [
   '/private/',
 ];
 
+// Search and AI crawlers that are explicitly welcome. A bot-specific group
+// replaces the "*" group, so each one repeats the private-path disallows.
+const AI_CRAWLERS = [
+  'GPTBot',
+  'OAI-SearchBot',
+  'ChatGPT-User',
+  'ClaudeBot',
+  'Claude-User',
+  'Claude-SearchBot',
+  'anthropic-ai',
+  'PerplexityBot',
+  'Perplexity-User',
+  'Google-Extended',
+  'Applebot',
+  'Applebot-Extended',
+  'Amazonbot',
+  'Meta-ExternalAgent',
+  'Meta-ExternalFetcher',
+  'CCBot',
+  'cohere-ai',
+  'DuckAssistBot',
+  'MistralAI-User',
+  'YouBot',
+];
+
 export default function robots(): MetadataRoute.Robots {
   const baseUrl = siteConfig.url.replace(/\/$/, '');
 
@@ -27,12 +52,19 @@ export default function robots(): MetadataRoute.Robots {
   }
 
   return {
-    rules: {
-      userAgent: '*',
-      // /_next/ holds the JS/CSS/images Google needs to render pages.
-      allow: ['/', '/_next/'],
-      disallow: PRIVATE_PATHS,
-    },
+    rules: [
+      {
+        userAgent: '*',
+        // /_next/ holds the JS/CSS/images Google needs to render pages.
+        allow: ['/', '/_next/'],
+        disallow: PRIVATE_PATHS,
+      },
+      {
+        userAgent: AI_CRAWLERS,
+        allow: ['/', '/_next/'],
+        disallow: PRIVATE_PATHS,
+      },
+    ],
     sitemap: `${baseUrl}/sitemap.xml`,
   };
 }
