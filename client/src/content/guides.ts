@@ -37,7 +37,7 @@ export const guides: Guide[] = [
   {
     slug: "what-is-pre-leased-commercial-property",
     title: "What Is a Pre-Leased Commercial Property?",
-    metaTitle: "What Is Pre-Leased Commercial Property? Benefits & Risks",
+    metaTitle: "What Is Pre-Leased Commercial Property? Guide 2027",
     description:
       "A pre-leased (pre-rented) commercial property is an office, retail unit or building sold with a tenant already paying rent. Learn how it works, the benefits and the risks to check.",
     summary:
@@ -121,7 +121,7 @@ export const guides: Guide[] = [
   {
     slug: "rental-yield-gross-vs-net",
     title: "How to Calculate Rental Yield on Commercial Property (Gross vs Net)",
-    metaTitle: "Commercial Rental Yield: Gross vs Net Yield Calculation",
+    metaTitle: "Commercial Rental Yield: Gross vs Net (2027 Guide)",
     description:
       "How to calculate gross and net rental yield on a commercial property in India, with a worked example and the costs that separate the two numbers.",
     summary:
@@ -210,7 +210,7 @@ export const guides: Guide[] = [
   {
     slug: "pre-leased-property-due-diligence-checklist",
     title: "Pre-Leased Property Due Diligence Checklist",
-    metaTitle: "Pre-Leased Property Due Diligence Checklist (India)",
+    metaTitle: "Pre-Leased Property Due Diligence Checklist 2027",
     description:
       "A practical checklist for buying a pre-leased office or retail unit in India: lease, tenant, title, encumbrances, approvals and costs to verify before you pay.",
     summary:
@@ -313,7 +313,7 @@ export const guides: Guide[] = [
   {
     slug: "lock-in-period-and-rent-escalation",
     title: "Lock-In Period and Rent Escalation in a Commercial Lease",
-    metaTitle: "Lock-In Period & Rent Escalation in Commercial Leases",
+    metaTitle: "Lock-In Period & Rent Escalation: 2027 Lease Guide",
     description:
       "What a lock-in period and rent escalation mean in a commercial lease, how they affect a pre-leased investment, and a worked escalation example.",
     summary:
@@ -395,7 +395,7 @@ export const guides: Guide[] = [
   {
     slug: "leasing-office-space-in-gurugram",
     title: "Leasing Office Space in Gurugram: What Businesses Should Check",
-    metaTitle: "Leasing Office Space in Gurugram: A Checklist for Businesses",
+    metaTitle: "Leasing Office Space in Gurugram: 2027 Checklist",
     description:
       "What to consider before leasing an office in Gurugram: carpet vs super area, total occupancy cost, lease terms, approvals, fit-out and location.",
     summary:
